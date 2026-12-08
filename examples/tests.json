@@ -1,0 +1,1049 @@
+[
+ {
+  "name": "rccl_000",
+  "seconds": 487.1,
+  "archs": [
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "attention_001",
+  "seconds": 467.0,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "attention_002",
+  "seconds": 8.4,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "fft_003",
+  "seconds": 626.0,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "sparse_004",
+  "seconds": 93.9,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "sparse_005",
+  "seconds": 136.3,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "fft_006",
+  "seconds": 5.3,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "reduce_007",
+  "seconds": 56.7,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "rccl_008",
+  "seconds": 129.8,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "softmax_009",
+  "seconds": 36.3,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "softmax_010",
+  "seconds": 95.9,
+  "archs": [
+   "gfx1100"
+  ]
+ },
+ {
+  "name": "softmax_011",
+  "seconds": 40.7,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "gemm_012",
+  "seconds": 9.3,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "conv_013",
+  "seconds": 374.2,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "gemm_014",
+  "seconds": 539.7,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "gemm_015",
+  "seconds": 58.5,
+  "archs": [
+   "gfx1100",
+   "gfx90a"
+  ]
+ },
+ {
+  "name": "softmax_016",
+  "seconds": 20.6,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "hip_graph_017",
+  "seconds": 639.6,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "conv_018",
+  "seconds": 5.3,
+  "archs": [
+   "gfx1100"
+  ]
+ },
+ {
+  "name": "fft_019",
+  "seconds": 15.7,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "attention_020",
+  "seconds": 74.6,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "hip_graph_021",
+  "seconds": 9.0,
+  "archs": [
+   "gfx1100",
+   "gfx90a"
+  ]
+ },
+ {
+  "name": "attention_022",
+  "seconds": 95.8,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "sparse_023",
+  "seconds": 5.1,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "rccl_024",
+  "seconds": 18.3,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "softmax_025",
+  "seconds": 40.4,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "sparse_026",
+  "seconds": 151.7,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "memcpy_027",
+  "seconds": 94.8,
+  "archs": [
+   "gfx1100",
+   "gfx90a"
+  ]
+ },
+ {
+  "name": "hip_graph_028",
+  "seconds": 18.4,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "reduce_029",
+  "seconds": 508.4,
+  "archs": [
+   "gfx1100"
+  ]
+ },
+ {
+  "name": "fft_030",
+  "seconds": 19.3,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "rccl_031",
+  "seconds": 61.1,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "conv_032",
+  "seconds": 8.9,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "hip_graph_033",
+  "seconds": 30.6,
+  "archs": [
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "conv_034",
+  "seconds": 12.4,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "sparse_035",
+  "seconds": 60.7,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "reduce_036",
+  "seconds": 111.0,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "rccl_037",
+  "seconds": 9.9,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "memcpy_038",
+  "seconds": 105.5,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "memcpy_039",
+  "seconds": 22.4,
+  "archs": [
+   "gfx1100"
+  ]
+ },
+ {
+  "name": "gemm_040",
+  "seconds": 8.6,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "softmax_041",
+  "seconds": 5.0,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "rccl_042",
+  "seconds": 10.6,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "conv_043",
+  "seconds": 8.4,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "gemm_044",
+  "seconds": 240.7,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "memcpy_045",
+  "seconds": 20.5,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "conv_046",
+  "seconds": 612.1,
+  "archs": [
+   "gfx942"
+  ]
+ },
+ {
+  "name": "sparse_047",
+  "seconds": 9.8,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "sparse_048",
+  "seconds": 9.7,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "conv_049",
+  "seconds": 44.4,
+  "archs": [
+   "gfx1100",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "rccl_050",
+  "seconds": 86.3,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "fft_051",
+  "seconds": 7.3,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "gemm_052",
+  "seconds": 23.4,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "sparse_053",
+  "seconds": 273.7,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "gemm_054",
+  "seconds": 27.0,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "reduce_055",
+  "seconds": 69.3,
+  "archs": [
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "memcpy_056",
+  "seconds": 76.0,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "hip_graph_057",
+  "seconds": 590.5,
+  "archs": [
+   "gfx942"
+  ]
+ },
+ {
+  "name": "reduce_058",
+  "seconds": 136.9,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "attention_059",
+  "seconds": 57.0,
+  "archs": [
+   "gfx1100"
+  ]
+ },
+ {
+  "name": "conv_060",
+  "seconds": 42.7,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "rccl_061",
+  "seconds": 45.8,
+  "archs": [
+   "gfx1100",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "memcpy_062",
+  "seconds": 259.0,
+  "archs": [
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "gemm_063",
+  "seconds": 44.2,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "softmax_064",
+  "seconds": 85.9,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "sparse_065",
+  "seconds": 9.9,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "reduce_066",
+  "seconds": 11.0,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "attention_067",
+  "seconds": 271.7,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "rccl_068",
+  "seconds": 9.8,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "memcpy_069",
+  "seconds": 10.3,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "rccl_070",
+  "seconds": 23.4,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "rccl_071",
+  "seconds": 118.3,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "softmax_072",
+  "seconds": 397.2,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "fft_073",
+  "seconds": 109.3,
+  "archs": [
+   "gfx1100",
+   "gfx90a"
+  ]
+ },
+ {
+  "name": "conv_074",
+  "seconds": 92.0,
+  "archs": [
+   "gfx942"
+  ]
+ },
+ {
+  "name": "rccl_075",
+  "seconds": 18.4,
+  "archs": [
+   "gfx1100",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "rccl_076",
+  "seconds": 37.5,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "conv_077",
+  "seconds": 12.6,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "conv_078",
+  "seconds": 34.1,
+  "archs": [
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "memcpy_079",
+  "seconds": 61.4,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "fft_080",
+  "seconds": 82.1,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "gemm_081",
+  "seconds": 21.1,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "gemm_082",
+  "seconds": 17.0,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "attention_083",
+  "seconds": 44.9,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "fft_084",
+  "seconds": 536.7,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "rccl_085",
+  "seconds": 139.4,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "reduce_086",
+  "seconds": 67.6,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "fft_087",
+  "seconds": 137.6,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "fft_088",
+  "seconds": 27.4,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "sparse_089",
+  "seconds": 13.6,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "fft_090",
+  "seconds": 78.6,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "hip_graph_091",
+  "seconds": 64.3,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "hip_graph_092",
+  "seconds": 9.1,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "hip_graph_093",
+  "seconds": 126.1,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "rccl_094",
+  "seconds": 10.3,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "fft_095",
+  "seconds": 60.8,
+  "archs": [
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "rccl_096",
+  "seconds": 43.6,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "rccl_097",
+  "seconds": 82.5,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "sparse_098",
+  "seconds": 12.2,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "gemm_099",
+  "seconds": 6.4,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "softmax_100",
+  "seconds": 39.7,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "rccl_101",
+  "seconds": 8.8,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "fft_102",
+  "seconds": 76.5,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "fft_103",
+  "seconds": 37.4,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "fft_104",
+  "seconds": 68.4,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "fft_105",
+  "seconds": 147.3,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "fft_106",
+  "seconds": 106.8,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "memcpy_107",
+  "seconds": 13.7,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "reduce_108",
+  "seconds": 20.7,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "conv_109",
+  "seconds": 22.3,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "conv_110",
+  "seconds": 29.6,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "hip_graph_111",
+  "seconds": 125.1,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "hip_graph_112",
+  "seconds": 231.3,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "reduce_113",
+  "seconds": 115.4,
+  "archs": [
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "fft_114",
+  "seconds": 257.9,
+  "archs": [
+   "gfx1100",
+   "gfx90a"
+  ]
+ },
+ {
+  "name": "gemm_115",
+  "seconds": 483.7,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "sparse_116",
+  "seconds": 44.8,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "reduce_117",
+  "seconds": 21.6,
+  "archs": [
+   "gfx1100"
+  ]
+ },
+ {
+  "name": "gemm_118",
+  "seconds": 23.3,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ },
+ {
+  "name": "conv_119",
+  "seconds": 29.7,
+  "archs": [
+   "gfx1100",
+   "gfx90a",
+   "gfx942"
+  ]
+ }
+]
