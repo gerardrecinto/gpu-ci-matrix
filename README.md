@@ -60,4 +60,6 @@ jobs:
 
 Not verified: the plan has not run on real GPU runners, and the sample durations are synthetic. Architecture names (gfx90a, gfx942, gfx1100) are public LLVM GPU targets used as labels.
 
+Contributing: see [CONTRIBUTING.md](CONTRIBUTING.md). Good first issues are labelled.
+
 MIT licensed.
